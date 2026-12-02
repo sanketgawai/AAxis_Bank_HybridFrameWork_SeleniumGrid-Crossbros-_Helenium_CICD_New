@@ -27,6 +27,7 @@ public class Temp {
 		WebDriverWait wait = new WebDriverWait(driver,Duration.ofSeconds(10));
 		driver.manage().window().maximize();
 		driver.get("https://www.axis.bank.in/");
+		int no =1;
 		
 //		WebElement allowOnlyNecessaryPopup = driver.findElement(By.xpath("//button[text()='Accept All']/following-sibling::button[text()='Allow Only Necessary']"));
 //		wait.until(ExpectedConditions.visibilityOf(allowOnlyNecessaryPopup));
